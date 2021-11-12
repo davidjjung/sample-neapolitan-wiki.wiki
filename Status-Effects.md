@@ -30,9 +30,10 @@ Vanilla Scent can be obtained from various sources in-game:
 | ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/vanilla_cake.png) Vanilla Cake | I | 0:05 | Unless Abnormals Delight is installed, this can only be consumed by interacting with Vanilla Cake in block form. |
 | ![](https://github.com/team-abnormals/abnormals-delight/blob/main/src/main/resources/assets/abnormals_delight/textures/item/vanilla_cake_slice.png) Slice of Vanilla Cake | I | 0:05 | Must have [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) installed in order to have this item. |
 
-
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/agility.png) Agility
 `effect.neapolitan.agility`
+
+Agility will enable entities to climb all blocks as if they were ascending ladders. Players can do this by holding the jump keybind when facing a vertical surface.
 
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/harmony.png) Harmony
 `effect.neapolitan.harmony`
