@@ -1,6 +1,5 @@
 ## Chocolate Foods
 
-***
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/chocolate_bar.png) Chocolate Bar
 `neapolitan:chocolate_bar`
 
@@ -19,5 +18,16 @@ Chocolate ice cream is crafted from a [Bowl](https://minecraft.fandom.com/wiki/B
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/chocolate_cake.png) Chocolate Cake
 `neapolitan:chocolate_cake`
 
-Chocolate cake is crafted from [Milk](https://minecraft.fandom.com/wiki/Milk_Bucket), [Sugar](https://minecraft.fandom.com/wiki/Sugar), [Wheat](https://minecraft.fandom.com/wiki/Wheat), a [Chocolate Bar](https://github.com/davidjjung/sample-wiki-repo/wiki/Foods#-chocolate-bar), and [Eggs](https://minecraft.fandom.com/wiki/Egg).
+Chocolate cake is crafted from [Milk](https://minecraft.fandom.com/wiki/Milk_Bucket), [Sugar](https://minecraft.fandom.com/wiki/Sugar), [Wheat](https://minecraft.fandom.com/wiki/Wheat), a [Chocolate Bar](https://github.com/davidjjung/sample-wiki-repo/wiki/Foods#-chocolate-bar), and [Eggs](https://minecraft.fandom.com/wiki/Egg). It fills 1 Hunger, provides 0.1 Saturation, and grants 200 ticks (10 seconds) of Sugar Rush. It must be placed and consumed by interacting with an empty hand, like a traditional [cake](https://minecraft.fandom.com/wiki/Cake).
 
+### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/chocolate_milkshake.png) Chocolate Milkshake
+`neapolitan:chocolate_milkshake`
+
+Chocolate milkshakes are crafted from [Glass Bottles](https://minecraft.fandom.com/wiki/Glass_Bottle), a [Chocolate Bar](https://github.com/davidjjung/sample-wiki-repo/wiki/Foods#-chocolate-bar), [Sugar](https://minecraft.fandom.com/wiki/Sugar), [Wheat](https://minecraft.fandom.com/wiki/Wheat), Vanilla Ice Cream, and [Milk](https://minecraft.fandom.com/wiki/Milk_Bucket). It fills 3 Hunger and provides 1.8 Saturation. Like all milkshakes, it can be consumed or fed to other players and mob entities, by interacting with them while the item is present in either the player's hand or off-hand. Consuming a chocolate milkshake will eliminate all negative-type [effects](https://minecraft.fandom.com/wiki/Effect#Effect_list) from the entity upon usage.
+
+## Vanilla Foods
+## Strawberry Foods
+## Banana Foods
+## Adzuki Foods
+## Mint Foods
+## Misc
