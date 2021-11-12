@@ -9,10 +9,10 @@ Chocolate bars are crafted from [Milk](https://minecraft.fandom.com/wiki/Milk_Bu
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/chocolate_spider_eye.png) Chocolate Spider Eye
 `neapolitan:chocolate_spider_eye"`
 
-Chocolate spider eyes are crafted from [Spider Eyes](https://minecraft.fandom.com/wiki/Spider_Eye) and a [Chocolate Bar](https://github.com/davidjjung/sample-wiki-repo/wiki/Items/_edit#-chocolate-bar). It fills 2 Hunger points and provides 0.7 Saturation. It also grants 800 ticks (40 seconds) of Sugar Rush, and 80 ticks (4 seconds) of [Poison](https://minecraft.fandom.com/wiki/Poison).
+Chocolate spider eyes are crafted from [Spider Eyes](https://minecraft.fandom.com/wiki/Spider_Eye) and a [Chocolate Bar](https://github.com/davidjjung/sample-wiki-repo/wiki/Foods#-chocolate-bar). It fills 2 Hunger points and provides 0.7 Saturation. It also grants 800 ticks (40 seconds) of Sugar Rush, and 80 ticks (4 seconds) of [Poison](https://minecraft.fandom.com/wiki/Poison).
 
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/chocolate_ice_cream.png) Chocolate Ice Cream
 `neapolitan:chocolate_ice_cream"`
 
-Chocolate ice cream is crafted from a [Bowl](https://minecraft.fandom.com/wiki/Bowl), a [Chocolate Bar](https://github.com/davidjjung/sample-wiki-repo/wiki/Items/_edit#-chocolate-bar), [Milk](https://minecraft.fandom.com/wiki/Milk_Bucket), Ice Cubes, and [Sugar](https://minecraft.fandom.com/wiki/Sugar). It fills 6 Hunger points and provides 2.4 Saturation. It also grants 100 ticks (5 seconds) of [Slowness](https://minecraft.fandom.com/wiki/Slowness) III, and 600 ticks (30 seconds) of Sugar Rush III.
+Chocolate ice cream is crafted from a [Bowl](https://minecraft.fandom.com/wiki/Bowl), a [Chocolate Bar](https://github.com/davidjjung/sample-wiki-repo/wiki/Foods#-chocolate-bar), [Milk](https://minecraft.fandom.com/wiki/Milk_Bucket), Ice Cubes, and [Sugar](https://minecraft.fandom.com/wiki/Sugar). It fills 6 Hunger points and provides 2.4 Saturation. It also grants 100 ticks (5 seconds) of [Slowness](https://minecraft.fandom.com/wiki/Slowness) III, and 600 ticks (30 seconds) of Sugar Rush III.
 
