@@ -8,4 +8,4 @@
 * Blocks
 * [Items](https://github.com/davidjjung/sample-wiki-repo/wiki/Items)
 * Entities
-* Status Effects
+* [Status Effects](https://github.com/davidjjung/sample-neapolitan-wiki/wiki/Status-Effects)
