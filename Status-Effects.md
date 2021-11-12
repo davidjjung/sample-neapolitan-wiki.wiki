@@ -1,4 +1,4 @@
-## Food Status Effects
+## Food Effects
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/sugar_rush.png) Sugar Rush
 `effect.neapolitan.sugar_rush`
 
@@ -22,16 +22,18 @@ Vanilla Scent can be obtained from various sources in-game:
 | ![](https://github.com/team-abnormals/abnormals-delight/blob/main/src/main/resources/assets/abnormals_delight/textures/item/vanilla_cake_slice.png) Slice of Vanilla Cake | I | 0:20 | Must have [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) installed in order to have this item. |
 
 
+### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/agility.png) Agility
+`effect.neapolitan.agility`
 
-Increased levels of 
-### Agility
+### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/harmony.png) Harmony
+`effect.neapolitan.harmony`
 
-### Harmony
-
-### Berserking
+### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/berserking.png) Berserking
+`effect.neapolitan.berserking`
 
 ## Miscellaneous
 
-### Slipping
+### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/slipping.png) Slipping
+`effect.neapolitan.slipping`
 
 Moves you in random directions.
