@@ -6,5 +6,6 @@
 
 ### Table of Contents
 * Blocks
-* Items
+* [Items](https://github.com/davidjjung/sample-wiki-repo/wiki/Items)
 * Entities
+* Status Effects
