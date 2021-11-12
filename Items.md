@@ -1,5 +1,5 @@
-## Food
-### Chocolate Foods
+# Food
+## Chocolate Foods
 
 ***
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/chocolate_bar.png) Chocolate Bar
