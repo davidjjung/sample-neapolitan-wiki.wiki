@@ -28,6 +28,6 @@ Chocolate milkshakes are crafted from [Glass Bottles](https://minecraft.fandom.c
 ## Vanilla Foods
 ## Strawberry Foods
 ## Banana Foods
-## Adzuki Foods
 ## Mint Foods
+## Adzuki Foods
 ## Misc
