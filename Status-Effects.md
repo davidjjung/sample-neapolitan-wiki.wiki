@@ -2,7 +2,7 @@
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/sugar_rush.png) Sugar Rush
 `effect.neapolitan.sugar_rush`
 
-Sugar Rush will cause entities to have increased movement speed for the first three quarters of the effect's active duration, and decreased speed for the final quarter. The entity's walking speed is increased by 1.25 times the effect level during the first duration, and decreased by 0.5 times the effect level for the second duration.
+Sugar Rush will cause entities to have increased movement speed for the first three quarters of the effect's active duration, and decreased speed for the final quarter. The entity's walking speed is increased by 1.25 times the effect level during the first duration, and decreased by a multiplier of 0.5 times the effect level for the second duration.
 
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/vanilla_scent.png) Vanilla Scent
 `effect.neapolitan.vanilla_scent`
