@@ -2,7 +2,7 @@
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/sugar_rush.png) Sugar Rush
 `effect.neapolitan.sugar_rush`
 
-Sugar Rush will cause entities to have increased movement speed for the first three quarters of the effect's active duration, and decreased speed for the final quarter. The entity's walking speed is increased by 1.25 times the effect level during the first duration, and decreased by a multiplier of 0.5 times the effect level for the second duration.
+Sugar Rush causes entities to have increased movement speed for the first three quarters of the effect's active duration, and decreased speed for the final quarter. The entity's walking speed is increased by 1.25 times the effect level during the first duration, and decreased by a multiplier of 0.5 times the effect level for the second duration.
 
 Sugar Rush can be obtained from various sources in-game:
 | Cause | Potency | Length | Notes |
@@ -16,7 +16,7 @@ Sugar Rush can be obtained from various sources in-game:
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/vanilla_scent.png) Vanilla Scent
 `effect.neapolitan.vanilla_scent`
 
-Vanilla Scent will block any other incoming [status effects](https://minecraft.fandom.com/wiki/Effect).  It has one potency level (active).
+Vanilla Scent blocks any other incoming [status effects](https://minecraft.fandom.com/wiki/Effect).  It has one potency level (active).
 * For instance, a player with Vanilla Scent would be unaffected by [splash potions](https://minecraft.fandom.com/wiki/Splash_Potion) or [lingering potions](https://minecraft.fandom.com/wiki/Lingering_Potion) of any type.
 * This applies to [Elder Guardians](https://minecraft.fandom.com/wiki/Elder_Guardian) giving Mining Fatigue in a radius, or projectiles of the [Wither](https://minecraft.fandom.com/wiki/Wither) inflicting the [Wither](https://minecraft.fandom.com/wiki/Wither_(effect)) effect. (Note that these will still deal damage.)
 
@@ -33,7 +33,7 @@ Vanilla Scent can be obtained from various sources in-game:
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/agility.png) Agility
 `effect.neapolitan.agility`
 
-Agility will enable entities to climb all blocks as if they were ascending ladders. Players can do this by holding the jump keybind when facing a vertical surface.
+Agility enables entities to climb all blocks as if they were ascending ladders. Players can do this by holding the jump keybind when facing a vertical surface.
 
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/harmony.png) Harmony
 `effect.neapolitan.harmony`
