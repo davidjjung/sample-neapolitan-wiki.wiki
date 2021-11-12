@@ -1,0 +1,37 @@
+## Food Status Effects
+### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/sugar_rush.png) Sugar Rush
+`effect.neapolitan.sugar_rush`
+
+Sugar Rush will cause entities to have increased movement speed for the first three quarters of the effect's active duration, and decreased speed for the final quarter. The entity's walking speed is increased by 1.25 times the effect level during the first duration, and decreased by 0.5 times the effect level for the second duration.
+
+### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/vanilla_scent.png) Vanilla Scent
+`effect.neapolitan.vanilla_scent`
+
+Vanilla Scent will block any other incoming [status effects](https://minecraft.fandom.com/wiki/Effect).  It has one potency level (active).
+* For instance, a player with Vanilla Scent would be unaffected by [splash potions](https://minecraft.fandom.com/wiki/Splash_Potion) or [lingering potions](https://minecraft.fandom.com/wiki/Lingering_Potion) of any type.
+* This applies to [Elder Guardians](https://minecraft.fandom.com/wiki/Elder_Guardian) giving Mining Fatigue in a radius, or projectiles of the [Wither](https://minecraft.fandom.com/wiki/Wither) inflicting the [Wither](https://minecraft.fandom.com/wiki/Wither_(effect)) effect. (Note that these will still deal damage.)
+
+Vanilla Scent can be obtained from various sources in-game:
+| Cause | Potency | Length | Notes |
+| ----- | ------- | ------ | ----- |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/dried_vanilla_pods.png) Dried Vanilla Pods | I | 0:10 | |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/vanilla_fudge.png) Vanilla Fudge | I | 0:05 | |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/vanilla_pudding.png) Vanilla Pudding | I | 0:15 | |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/vanilla_ice_cream.png) Vanilla Pudding | I | 0:20 | |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/vanilla_cake.png) Vanilla Cake | I | 0:05 | Unless Abnormals Delight is installed, must be consumed by right clicking the Vanilla Cake block. |
+| ![](https://github.com/team-abnormals/abnormals-delight/blob/main/src/main/resources/assets/abnormals_delight/textures/item/vanilla_cake_slice.png) Slice of Vanilla Cake | I | 0:20 | Must have [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) installed in order to have this item. |
+
+
+
+Increased levels of 
+### Agility
+
+### Harmony
+
+### Berserking
+
+## Miscellaneous
+
+### Slipping
+
+Moves you in random directions.
