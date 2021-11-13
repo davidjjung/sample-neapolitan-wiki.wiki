@@ -82,4 +82,11 @@ Harmony can be obtained from various sources in-game:
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/slipping.png) Slipping
 `effect.neapolitan.slipping`
 
-Moves you in random directions.
+Slipping moves entities without the entity_type tag `unaffected_by_slipping` in random directions.
+
+Slipping can be obtained from various sources in-game:
+| Cause | Potency | Length | Notes |
+| ----- | ------- | ------ | ----- |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/banana_bunch.png) Banana Peel (entity) | I | 0:05 | Granted by stepping on, or being pushed into, a banana peel entity. |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/bananarrow.png) Bananarrow | I | 0:05 |
+| Plantain Spider | I | -- | Granted by getting bitten by a Plantain Spider entity. Grants 40 ticks (2 seconds) in [Easy Mode](https://minecraft.fandom.com/wiki/Difficulty#Easy), 100 ticks (2 seconds) in [Normal Mode](https://minecraft.fandom.com/wiki/Difficulty#Normal), and 160 ticks (8 seconds) in [Hard Mode](https://minecraft.fandom.com/wiki/Difficulty#Hard). |
