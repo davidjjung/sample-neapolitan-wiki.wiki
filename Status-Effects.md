@@ -48,10 +48,34 @@ Agility can be obtained from various sources in-game:
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/berserking.png) Berserking
 `effect.neapolitan.berserking`
 
-Berserking causes entities to deal increasing melee damage output and defense, depending on the effect level. Each additional level increases the entity's melee damage by 0.5 points, stopping at level X (granting a total of 5.0 additional points of damage). Killing mobs will increase the entity's Berserking level.
+Berserking causes entities to deal increasing melee damage output and defense, depending on the effect level. Each additional level increases the entity's [melee damage](https://minecraft.fandom.com/wiki/Damage#Dealing_damage) by 0.5 points, stopping at level X (granting a total of 5.0 additional points of damage). Killing mobs will increase the entity's Berserking level.
+
+Berserking can be obtained from various sources in-game:
+| Cause | Potency | Length | Notes |
+| ----- | ------- | ------ | ----- |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_leaves.png) Mint Leaves | I | 0:30 | |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_chops.png) Mint Chops | I | 0:45 | |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/cooked_mint_chops.png) Cooked Mint Chops | I | 1:00 | |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_candies.png) Mint Candies | I | 2:00 | |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_ice_cream.png) Mint Ice Cream | I | 1:20 | Also grants [Slowness](https://minecraft.fandom.com/wiki/Slowness) III for 100 ticks (5 seconds). |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_cake.png) Mint Cake | I | 0:15 | Unless [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) is installed, this can only be consumed by interacting with Mint Cake in block form. |
+| ![](https://github.com/team-abnormals/abnormals-delight/blob/main/src/main/resources/assets/abnormals_delight/textures/item/mint_cake_slice.png) Slice of Mint Cake | I | 0:15 | Must have [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) installed in order to have this item. |
 
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/harmony.png) Harmony
 `effect.neapolitan.harmony`
+
+Harmony causes [monster entities](https://minecraft.fandom.com/wiki/Mob) to run away from players with an active effect in a 12x12 radius. Mobs with the entity_type tag `unaffected_by_harmony` will not alter their normal behavior. It has one potency level (active).
+* The "monster" qualification guarantees that mobs such as [Pillagers](https://minecraft.fandom.com/wiki/Pillager), [Piglins](https://minecraft.fandom.com/wiki/Piglins), and [Hoglins](https://minecraft.fandom.com/wiki/Hoglin) are naturally unaffected.
+
+Harmony can be obtained from various sources in-game:
+| Cause | Potency | Length | Notes |
+| ----- | ------- | ------ | ----- |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/roasted_adzuki_beans.png) Roasted Adzuki Beans | I | 0:05 | |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/adzuki_bun.png) Adzuki Bun | I | 0:15 |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/adzuki_stew.png) Adzuki Stew | I | 0:20 | |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/adzuki_ice_cream.png) Adzuki Ice Cream | I | 0:30 | Also grants [Slowness](https://minecraft.fandom.com/wiki/Slowness) III for 100 ticks (5 seconds). |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/adzuki_cake.png) Adzuki Cake | I | 0:10 | Unless [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) is installed, this can only be consumed by interacting with Adzuki Cake in block form. |
+| ![](https://github.com/team-abnormals/abnormals-delight/blob/main/src/main/resources/assets/abnormals_delight/textures/item/adzuki_cake_slice.png) Slice of Adzuki Cake | I | 0:10 | Must have [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) installed in order to have this item. |
 
 ## Miscellaneous
 
