@@ -53,23 +53,6 @@ Agility can be obtained from various sources in-game:
 | ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/strawberry_banana_smoothie.png) Strawberry Banana Smoothie | I | 0:30 | Also heals the player for 2 health (![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200823130125)). |
 | ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/adzuki_curry.png) Adzuki Curry | I | 0:15 | Also grants Harmony for 300 ticks (15 seconds). |
 
-### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/berserking.png) Berserking
-`effect.neapolitan.berserking`
-
-Berserking causes entities to deal increasing melee damage output and defense, depending on the effect level. Each additional level increases the entity's [melee damage](https://minecraft.fandom.com/wiki/Damage#Dealing_damage) by 0.5 points, stopping at level X (granting a total of 5.0 additional points of damage). Killing mobs will increase the entity's Berserking level.
-
-Berserking can be obtained from various sources in-game:
-| Cause | Potency | Length | Notes |
-| ----- | ------- | ------ | ----- |
-| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_leaves.png) Mint Leaves | I | 0:30 | |
-| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_chops.png) Mint Chops | I | 0:45 | |
-| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/cooked_mint_chops.png) Cooked Mint Chops | I | 1:00 | |
-| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_candies.png) Mint Candies | I | 2:00 | |
-| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_ice_cream.png) Mint Ice Cream | I | 1:20 | Also grants [Slowness](https://minecraft.fandom.com/wiki/Slowness) III for 100 ticks (5 seconds). |
-| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_cake.png) Mint Cake | I | 0:15 | Unless [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) is installed, this can only be consumed by interacting with Mint Cake in block form. |
-| ![](https://github.com/team-abnormals/abnormals-delight/blob/main/src/main/resources/assets/abnormals_delight/textures/item/mint_cake_slice.png) Slice of Mint Cake | I | 0:15 | Must have [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) installed in order to have this item. |
-| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_chocolate.png) Mint Chocolate | I | 1:00 | Also grants Sugar Rush for 200 ticks (10 seconds). |
-
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/harmony.png) Harmony
 `effect.neapolitan.harmony`
 
@@ -87,6 +70,23 @@ Harmony can be obtained from various sources in-game:
 | ![](https://github.com/team-abnormals/abnormals-delight/blob/main/src/main/resources/assets/abnormals_delight/textures/item/adzuki_cake_slice.png) Slice of Adzuki Cake | I | 0:10 | Must have [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) installed in order to have this item. |
 | ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/strawberry_bean_bonbons.png) Strawberry Bean Bonbons | I | 0:05 | Also heals the player for 2 health (![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200823130125)). |
 | ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/adzuki_curry.png) Adzuki Curry | I | 0:15 | Also grants Agility for 300 ticks (15 seconds). |
+
+### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/berserking.png) Berserking
+`effect.neapolitan.berserking`
+
+Berserking causes entities to deal increasing melee damage output and defense, depending on the effect level. Each additional level increases the entity's [melee damage](https://minecraft.fandom.com/wiki/Damage#Dealing_damage) by 0.5 points, stopping at level X (granting a total of 5.0 additional points of damage). Killing mobs will increase the entity's Berserking level.
+
+Berserking can be obtained from various sources in-game:
+| Cause | Potency | Length | Notes |
+| ----- | ------- | ------ | ----- |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_leaves.png) Mint Leaves | I | 0:30 | |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_chops.png) Mint Chops | I | 0:45 | |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/cooked_mint_chops.png) Cooked Mint Chops | I | 1:00 | |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_candies.png) Mint Candies | I | 2:00 | |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_ice_cream.png) Mint Ice Cream | I | 1:20 | Also grants [Slowness](https://minecraft.fandom.com/wiki/Slowness) III for 100 ticks (5 seconds). |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_cake.png) Mint Cake | I | 0:15 | Unless [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) is installed, this can only be consumed by interacting with Mint Cake in block form. |
+| ![](https://github.com/team-abnormals/abnormals-delight/blob/main/src/main/resources/assets/abnormals_delight/textures/item/mint_cake_slice.png) Slice of Mint Cake | I | 0:15 | Must have [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) installed in order to have this item. |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_chocolate.png) Mint Chocolate | I | 1:00 | Also grants Sugar Rush for 200 ticks (10 seconds). |
 
 ## Miscellaneous
 
