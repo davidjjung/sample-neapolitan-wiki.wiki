@@ -12,6 +12,10 @@ Sugar Rush can be obtained from various sources in-game:
 | ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/chocolate_ice_cream.png) [Chocolate Ice Cream](https://github.com/davidjjung/sample-neapolitan-wiki/wiki/Foods#-chocolate-ice-cream) | III | 0:30 | Also grants [Slowness](https://minecraft.fandom.com/wiki/Slowness) III for 100 ticks (5 seconds). |
 | ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/chocolate_cake.png) [Chocolate Cake](https://github.com/davidjjung/sample-neapolitan-wiki/wiki/Foods#-chocolate-cake) | I | 0:05 | Unless [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight is installed, this can only be consumed by interacting with Chocolate Cake in block form. |
 | ![](https://github.com/team-abnormals/abnormals-delight/blob/main/src/main/resources/assets/abnormals_delight/textures/item/chocolate_cake_slice.png) Slice of Chocolate Cake | I | 0:20 | Must have [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) installed in order to access this item. |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/chocolate_strawberries.png) Chocolate Strawberries | I | 0:10 | Also heals the player for 1 health (![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/24/Half_Heart_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200823130124)) upon consumption. |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/vanilla_chocolate_fingers.png) Vanilla Chocolate Fingers | I | 0:10 | Also grants Vanilla Scent for 100 ticks (5 seconds). |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_chocolate.png) Mint Chocolate | I | 0:10 | Also grants Berserking for 1200 ticks (60 seconds). |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/neapolitan_ice_cream.png) Neapolitan Ice Cream | II | 0:20 | Also grants [Slowness](https://minecraft.fandom.com/wiki/Slowness) III for 100 ticks (5 seconds) and Vanilla Scent for 200 ticks (10 seconds). |
 
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/vanilla_scent.png) Vanilla Scent
 `effect.neapolitan.vanilla_scent`
@@ -29,6 +33,8 @@ Vanilla Scent can be obtained from various sources in-game:
 | ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/vanilla_ice_cream.png) Vanilla Ice Cream | I | 0:20 | Also grants [Slowness](https://minecraft.fandom.com/wiki/Slowness) III for 100 ticks (5 seconds). |
 | ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/vanilla_cake.png) Vanilla Cake | I | 0:05 | Unless [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) is installed, this can only be consumed by interacting with Vanilla Cake in block form. |
 | ![](https://github.com/team-abnormals/abnormals-delight/blob/main/src/main/resources/assets/abnormals_delight/textures/item/vanilla_cake_slice.png) Slice of Vanilla Cake | I | 0:05 | Must have [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) installed in order to have this item. |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/vanilla_chocolate_fingers.png) Vanilla Chocolate Fingers | I | 0:05 | Also grants Sugar Rush for 200 ticks (10 seconds). |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/neapolitan_ice_cream.png) Neapolitan Ice Cream | I | 0:20 | Also grants [Slowness](https://minecraft.fandom.com/wiki/Slowness) III for 100 ticks (5 seconds) and Sugar Rush II for 400 ticks (20 seconds). |
 
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/agility.png) Agility
 `effect.neapolitan.agility`
@@ -44,6 +50,8 @@ Agility can be obtained from various sources in-game:
 | ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/banana_ice_cream.png) Banana Ice Cream | I | 1:00 | Also grants [Slowness](https://minecraft.fandom.com/wiki/Slowness) III for 100 ticks (5 seconds). |
 | ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/banana_cake.png) Banana Cake | I | 0:10 | Unless [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) is installed, this can only be consumed by interacting with Banana Cake in block form. |
 | ![](https://github.com/team-abnormals/abnormals-delight/blob/main/src/main/resources/assets/abnormals_delight/textures/item/banana_cake_slice.png) Slice of Banana Cake | I | 0:10 | Must have [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) installed in order to have this item. |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/strawberry_banana_smoothie.png) Strawberry Banana Smoothie | I | 0:30 | Also heals the player for 2 health (![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200823130125)). |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/adzuki_curry.png) Adzuki Curry | I | 0:15 | Also grants Harmony for 300 ticks (15 seconds). |
 
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/berserking.png) Berserking
 `effect.neapolitan.berserking`
@@ -60,6 +68,7 @@ Berserking can be obtained from various sources in-game:
 | ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_ice_cream.png) Mint Ice Cream | I | 1:20 | Also grants [Slowness](https://minecraft.fandom.com/wiki/Slowness) III for 100 ticks (5 seconds). |
 | ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_cake.png) Mint Cake | I | 0:15 | Unless [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) is installed, this can only be consumed by interacting with Mint Cake in block form. |
 | ![](https://github.com/team-abnormals/abnormals-delight/blob/main/src/main/resources/assets/abnormals_delight/textures/item/mint_cake_slice.png) Slice of Mint Cake | I | 0:15 | Must have [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) installed in order to have this item. |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/mint_chocolate.png) Mint Chocolate | I | 1:00 | Also grants Sugar Rush for 200 ticks (10 seconds). |
 
 ### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/mob_effect/harmony.png) Harmony
 `effect.neapolitan.harmony`
@@ -76,6 +85,8 @@ Harmony can be obtained from various sources in-game:
 | ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/adzuki_ice_cream.png) Adzuki Ice Cream | I | 0:30 | Also grants [Slowness](https://minecraft.fandom.com/wiki/Slowness) III for 100 ticks (5 seconds). |
 | ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/adzuki_cake.png) Adzuki Cake | I | 0:10 | Unless [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) is installed, this can only be consumed by interacting with Adzuki Cake in block form. |
 | ![](https://github.com/team-abnormals/abnormals-delight/blob/main/src/main/resources/assets/abnormals_delight/textures/item/adzuki_cake_slice.png) Slice of Adzuki Cake | I | 0:10 | Must have [Abnormals Delight](https://www.curseforge.com/minecraft/mc-mods/abnormals-delight) installed in order to have this item. |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/strawberry_bean_bonbons.png) Strawberry Bean Bonbons | I | 0:05 | Also heals the player for 2 health (![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200823130125)). |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/adzuki_curry.png) Adzuki Curry | I | 0:15 | Also grants Agility for 300 ticks (15 seconds). |
 
 ## Miscellaneous
 
