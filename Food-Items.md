@@ -24,6 +24,8 @@ Chocolate cake is crafted from [Milk](https://minecraft.fandom.com/wiki/Milk_Buc
 `neapolitan:chocolate_milkshake`
 
 Chocolate milkshakes are crafted from [Glass Bottles](https://minecraft.fandom.com/wiki/Glass_Bottle), a [Chocolate Bar](https://github.com/davidjjung/sample-wiki-repo/wiki/Foods#-chocolate-bar), [Sugar](https://minecraft.fandom.com/wiki/Sugar), [Wheat](https://minecraft.fandom.com/wiki/Wheat), Vanilla Ice Cream, and [Milk](https://minecraft.fandom.com/wiki/Milk_Bucket). It fills 3 Hunger and provides 1.8 Saturation. Like all milkshakes, it can be consumed or fed to other players and mob entities, by interacting with them while the item is present in either the player's hand or off-hand. Consuming a chocolate milkshake will eliminate all negative-type [effects](https://minecraft.fandom.com/wiki/Effect#Effect_list) from the entity upon usage.
+##
+_For foods that mix chocolate and other Neapolitan flavors, see Chocolate Strawberries, Vanilla Chocolate Fingers, Mint Chocolate, and Neapolitan Ice Cream._
 
 ## Vanilla Foods
 ## Strawberry Foods
@@ -31,3 +33,8 @@ Chocolate milkshakes are crafted from [Glass Bottles](https://minecraft.fandom.c
 ## Mint Foods
 ## Adzuki Foods
 ## Misc
+
+### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/chocolate_strawberries.png) Chocolate Strawberries
+`neapolitan:chocolate_strawberries`
+
+Chocolate strawberries are crafted from Strawberries and a [Chocolate Bar](https://github.com/davidjjung/sample-wiki-repo/wiki/Foods#-chocolate-bar). It fills 4 Hunger points and provides 0.4 Saturation. It also heals the player for 1 health (![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/24/Half_Heart_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200823130124)) upon consumption.
