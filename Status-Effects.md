@@ -88,5 +88,5 @@ Slipping can be obtained from various sources in-game:
 | Cause | Potency | Length | Notes |
 | ----- | ------- | ------ | ----- |
 | ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/banana_bunch.png) Banana Peel (entity) | I | 0:05 | Granted by stepping on, or being pushed into, a banana peel entity. |
-| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/bananarrow.png) Bananarrow | I | 0:05 |
-| Plantain Spider | I | -- | Granted by getting bitten by a Plantain Spider entity. Grants 40 ticks (2 seconds) in [Easy Mode](https://minecraft.fandom.com/wiki/Difficulty#Easy), 100 ticks (2 seconds) in [Normal Mode](https://minecraft.fandom.com/wiki/Difficulty#Normal), and 160 ticks (8 seconds) in [Hard Mode](https://minecraft.fandom.com/wiki/Difficulty#Hard). |
+| ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/bananarrow.png) Bananarrow | I | 0:05 | Granted by getting hit by a Bananarrow entity.  |
+| ![](https://imgur.com/4qYC5H7.png) Plantain Spider | I | Varies | Granted by getting bitten by a Plantain Spider entity. Grants 40 ticks (2 seconds) in [Easy Mode](https://minecraft.fandom.com/wiki/Difficulty#Easy), 100 ticks (5 seconds) in [Normal Mode](https://minecraft.fandom.com/wiki/Difficulty#Normal), and 160 ticks (8 seconds) in [Hard Mode](https://minecraft.fandom.com/wiki/Difficulty#Hard). |
