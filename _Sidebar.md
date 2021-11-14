@@ -1,4 +1,4 @@
-Chocolate
+**Chocolate**
 
 - [[Items]]
   - [[Food Items]]
