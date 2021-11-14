@@ -244,3 +244,13 @@ Adzuki Curry is crafted from [Roasted Adzuki Beans](https://github.com/davidjjun
 `neapolitan:neapolitan_ice_cream`
 
 Neapolitan Ice Cream is crafted from a [Bowl](https://minecraft.fandom.com/wiki/Bowl), a Chocolate Bar, Strawberries, Dried Vanilla Pods, [Milk](https://minecraft.fandom.com/wiki/Milk_Bucket), Ice Cubes, and [Sugar](https://minecraft.fandom.com/wiki/Sugar). It fills 12 Hunger points and provides 3.6 Saturation. It also grants 100 ticks (5 seconds) of [Slowness](https://minecraft.fandom.com/wiki/Slowness) III, 400 ticks (20 seconds) of [Sugar Rush](https://github.com/davidjjung/sample-wiki-repo/wiki/Status-Effects#-sugar-rush) II, and 400 ticks (20 seconds) of [Vanilla Scent](https://github.com/davidjjung/sample-neapolitan-wiki/wiki/Status-Effects#-vanilla-scent). It also heals the player for 2 health (![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200823130125)).
+
+### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/ice_cubes.png) Ice Cubes
+`neapolitan:ice_cubes`
+
+Ice Cubes are obtained from breaking [Ice](https://minecraft.fandom.com/wiki/Ice) without [Silk Touch](https://minecraft.fandom.com/wiki/Silk_Touch). They provide no nutritional value, but are a necessary component for crafting Ice Cream.
+
+### ![](https://github.com/team-abnormals/neapolitan/blob/main/src/main/resources/assets/neapolitan/textures/item/milk_bottle.png) Milk Bottle
+`neapolitan:milk_bottle`
+
+Milk Bottles are obtained from (if configured to "on") using a [Glass Bottle](https://minecraft.fandom.com/wiki/Glass_Bottle) on a [Cow](https://minecraft.fandom.com/wiki/Cow), or by crafting it with a [Milk Bucket](https://minecraft.fandom.com/wiki/Milk_Bucket). They provide no nutritional value, but are a stackable alternative to Milk Buckets. They clear one random [status effect](https://minecraft.fandom.com/wiki/Effect) when consumed.
